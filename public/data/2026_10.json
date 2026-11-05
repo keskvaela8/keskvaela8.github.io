@@ -1,0 +1,713 @@
+{
+  "period": { "start": "2026-10-01", "end": "2026-10-31" },
+  "apartments": [
+    {
+      "number": "1",
+      "consumables": [
+        {
+          "label": "WATER",
+          "dueDate": "20.11.2026",
+          "total": {
+            "consumed": { "value": 7.8972499999999926, "unit": "m3" },
+            "payable": { "value": 37.02, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_START",
+              "value": 321.124,
+              "unit": "m3"
+            },
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_END",
+              "value": 325.51,
+              "unit": "m3"
+            },
+            { "label": "COLD_WATER", "value": 4.385999999999967, "unit": "m3" },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_START",
+              "value": 201.111,
+              "unit": "m3"
+            },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_END",
+              "value": 204.118,
+              "unit": "m3"
+            },
+            { "label": "HOT_WATER", "value": 3.007000000000005, "unit": "m3" },
+            {
+              "label": "GENERAL_COLD_WATER",
+              "value": 0.5042500000000203,
+              "unit": "m3"
+            }
+          ],
+          "prices": [
+            {
+              "label": "WATER_FEE",
+              "value": 5.811357894736842,
+              "unit": "€/m3"
+            },
+            {
+              "label": "WATER_SUBSCRIPTION_PER_APARTMENT",
+              "value": 0,
+              "unit": "€"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "202621076" },
+            { "label": "RECEIVER", "value": "OÜ Kiili KVH" },
+            { "label": "REFERENCE_NUMBER", "value": "39615" },
+            { "label": "Swedbank", "value": "EE112200221017197662" },
+            { "label": "SEB Pank", "value": "EE681010220225704223" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY",
+          "dueDate": "14.11.2026",
+          "total": {
+            "consumed": { "value": 511.09945854398245, "unit": "KWh" },
+            "payable": { "value": 60.67, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 223.59999999999854,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 14616.2,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 14839.8,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 95.3939585439839,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_FEE",
+              "value": 0.11869660306329383,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "112026043103" },
+            { "label": "RECEIVER", "value": "AS Alexela" },
+            { "label": "REFERENCE_NUMBER", "value": "210005863207" },
+            { "label": "Swedbank", "value": "EE112200221055476772" },
+            { "label": "SEB Pank", "value": "EE731010220213091223" },
+            { "label": "LHV", "value": "EE387700771003359948" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY_NETWORK",
+          "dueDate": "17.11.2026",
+          "total": {
+            "consumed": { "value": 511.09945854398245, "unit": "KWh" },
+            "payable": { "value": 47.52, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 223.59999999999854,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 14616.2,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 14839.8,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 95.3939585439839,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_NETWORK_FEE",
+              "value": 0.05791264509174956,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_SUBSCRIPTION_PER_APARTMENT",
+              "value": 17.9149,
+              "unit": "€"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_RENEWABLE_FEE",
+              "value": 0,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_EXCISE_TAX",
+              "value": 0,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "641151798920" },
+            { "label": "RECEIVER", "value": "Enefit OÜ" },
+            { "label": "REFERENCE_NUMBER", "value": "64121654177" },
+            { "label": "Swedbank", "value": "EE322200221112223334" },
+            { "label": "SEB Pank", "value": "EE081010002059413005" },
+            { "label": "Luminor", "value": "EE431700017000115797" },
+            { "label": "LHV", "value": "EE837700771009807601" }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "consumables": [
+        {
+          "label": "WATER",
+          "dueDate": "20.11.2026",
+          "total": {
+            "consumed": { "value": 7.4422500000000085, "unit": "m3" },
+            "payable": { "value": 34.88, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_START",
+              "value": 167.906,
+              "unit": "m3"
+            },
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_END",
+              "value": 171.612,
+              "unit": "m3"
+            },
+            { "label": "COLD_WATER", "value": 3.705999999999989, "unit": "m3" },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_START",
+              "value": 126.738,
+              "unit": "m3"
+            },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_END",
+              "value": 129.97,
+              "unit": "m3"
+            },
+            { "label": "HOT_WATER", "value": 3.2319999999999993, "unit": "m3" },
+            {
+              "label": "GENERAL_COLD_WATER",
+              "value": 0.5042500000000203,
+              "unit": "m3"
+            }
+          ],
+          "prices": [
+            {
+              "label": "WATER_FEE",
+              "value": 5.811357894736842,
+              "unit": "€/m3"
+            },
+            {
+              "label": "WATER_SUBSCRIPTION_PER_APARTMENT",
+              "value": 0,
+              "unit": "€"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "202621076" },
+            { "label": "RECEIVER", "value": "OÜ Kiili KVH" },
+            { "label": "REFERENCE_NUMBER", "value": "39615" },
+            { "label": "Swedbank", "value": "EE112200221017197662" },
+            { "label": "SEB Pank", "value": "EE681010220225704223" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY",
+          "dueDate": "14.11.2026",
+          "total": {
+            "consumed": { "value": 455.4373503538929, "unit": "KWh" },
+            "payable": { "value": 54.06, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 160.80000000000018,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 7811.7,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 7972.5,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 102.53185035389271,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_FEE",
+              "value": 0.11869660306329383,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "112026043103" },
+            { "label": "RECEIVER", "value": "AS Alexela" },
+            { "label": "REFERENCE_NUMBER", "value": "210005863207" },
+            { "label": "Swedbank", "value": "EE112200221055476772" },
+            { "label": "SEB Pank", "value": "EE731010220213091223" },
+            { "label": "LHV", "value": "EE387700771003359948" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY_NETWORK",
+          "dueDate": "17.11.2026",
+          "total": {
+            "consumed": { "value": 455.4373503538929, "unit": "KWh" },
+            "payable": { "value": 44.3, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 160.80000000000018,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 7811.7,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 7972.5,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 102.53185035389271,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_NETWORK_FEE",
+              "value": 0.05791264509174956,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_SUBSCRIPTION_PER_APARTMENT",
+              "value": 17.9149,
+              "unit": "€"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_RENEWABLE_FEE",
+              "value": 0,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_EXCISE_TAX",
+              "value": 0,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "641151798920" },
+            { "label": "RECEIVER", "value": "Enefit OÜ" },
+            { "label": "REFERENCE_NUMBER", "value": "64121654177" },
+            { "label": "Swedbank", "value": "EE322200221112223334" },
+            { "label": "SEB Pank", "value": "EE081010002059413005" },
+            { "label": "Luminor", "value": "EE431700017000115797" },
+            { "label": "LHV", "value": "EE837700771009807601" }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "consumables": [
+        {
+          "label": "WATER",
+          "dueDate": "20.11.2026",
+          "total": {
+            "consumed": { "value": 10.804250000000032, "unit": "m3" },
+            "payable": { "value": 50.64, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_START",
+              "value": 498.357,
+              "unit": "m3"
+            },
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_END",
+              "value": 504.278,
+              "unit": "m3"
+            },
+            { "label": "COLD_WATER", "value": 5.920999999999992, "unit": "m3" },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_START",
+              "value": 398.835,
+              "unit": "m3"
+            },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_END",
+              "value": 403.214,
+              "unit": "m3"
+            },
+            { "label": "HOT_WATER", "value": 4.379000000000019, "unit": "m3" },
+            {
+              "label": "GENERAL_COLD_WATER",
+              "value": 0.5042500000000203,
+              "unit": "m3"
+            }
+          ],
+          "prices": [
+            {
+              "label": "WATER_FEE",
+              "value": 5.811357894736842,
+              "unit": "€/m3"
+            },
+            {
+              "label": "WATER_SUBSCRIPTION_PER_APARTMENT",
+              "value": 0,
+              "unit": "€"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "202621076" },
+            { "label": "RECEIVER", "value": "OÜ Kiili KVH" },
+            { "label": "REFERENCE_NUMBER", "value": "39615" },
+            { "label": "Swedbank", "value": "EE112200221017197662" },
+            { "label": "SEB Pank", "value": "EE681010220225704223" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY",
+          "dueDate": "14.11.2026",
+          "total": {
+            "consumed": { "value": 656.3247366026324, "unit": "KWh" },
+            "payable": { "value": 77.91, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 325.3000000000029,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 16727.6,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 17052.9,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 138.9192366026294,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_FEE",
+              "value": 0.11869660306329383,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "112026043103" },
+            { "label": "RECEIVER", "value": "AS Alexela" },
+            { "label": "REFERENCE_NUMBER", "value": "210005863207" },
+            { "label": "Swedbank", "value": "EE112200221055476772" },
+            { "label": "SEB Pank", "value": "EE731010220213091223" },
+            { "label": "LHV", "value": "EE387700771003359948" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY_NETWORK",
+          "dueDate": "17.11.2026",
+          "total": {
+            "consumed": { "value": 656.3247366026324, "unit": "KWh" },
+            "payable": { "value": 55.93, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 325.3000000000029,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 16727.6,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 17052.9,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 138.9192366026294,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_NETWORK_FEE",
+              "value": 0.05791264509174956,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_SUBSCRIPTION_PER_APARTMENT",
+              "value": 17.9149,
+              "unit": "€"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_RENEWABLE_FEE",
+              "value": 0,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_EXCISE_TAX",
+              "value": 0,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "641151798920" },
+            { "label": "RECEIVER", "value": "Enefit OÜ" },
+            { "label": "REFERENCE_NUMBER", "value": "64121654177" },
+            { "label": "Swedbank", "value": "EE322200221112223334" },
+            { "label": "SEB Pank", "value": "EE081010002059413005" },
+            { "label": "Luminor", "value": "EE431700017000115797" },
+            { "label": "LHV", "value": "EE837700771009807601" }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "consumables": [
+        {
+          "label": "WATER",
+          "dueDate": "20.11.2026",
+          "total": {
+            "consumed": { "value": 11.856249999999967, "unit": "m3" },
+            "payable": { "value": 55.57, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_START",
+              "value": 412.367,
+              "unit": "m3"
+            },
+            {
+              "label": "COLD_WATER_READING_AT_PERIOD_END",
+              "value": 418.513,
+              "unit": "m3"
+            },
+            { "label": "COLD_WATER", "value": 6.145999999999958, "unit": "m3" },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_START",
+              "value": 155.781,
+              "unit": "m3"
+            },
+            {
+              "label": "HOT_WATER_READING_AT_PERIOD_END",
+              "value": 160.987,
+              "unit": "m3"
+            },
+            { "label": "HOT_WATER", "value": 5.205999999999989, "unit": "m3" },
+            {
+              "label": "GENERAL_COLD_WATER",
+              "value": 0.5042500000000203,
+              "unit": "m3"
+            }
+          ],
+          "prices": [
+            {
+              "label": "WATER_FEE",
+              "value": 5.811357894736842,
+              "unit": "€/m3"
+            },
+            {
+              "label": "WATER_SUBSCRIPTION_PER_APARTMENT",
+              "value": 0,
+              "unit": "€"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "202621076" },
+            { "label": "RECEIVER", "value": "OÜ Kiili KVH" },
+            { "label": "REFERENCE_NUMBER", "value": "39615" },
+            { "label": "Swedbank", "value": "EE112200221017197662" },
+            { "label": "SEB Pank", "value": "EE681010220225704223" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY",
+          "dueDate": "14.11.2026",
+          "total": {
+            "consumed": { "value": 614.8604544994926, "unit": "KWh" },
+            "payable": { "value": 72.99, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 257.59999999999854,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 28050.5,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 28308.1,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 165.15495449949395,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_FEE",
+              "value": 0.11869660306329383,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "112026043103" },
+            { "label": "RECEIVER", "value": "AS Alexela" },
+            { "label": "REFERENCE_NUMBER", "value": "210005863207" },
+            { "label": "Swedbank", "value": "EE112200221055476772" },
+            { "label": "SEB Pank", "value": "EE731010220213091223" },
+            { "label": "LHV", "value": "EE387700771003359948" }
+          ]
+        },
+        {
+          "label": "ELECTRICITY_NETWORK",
+          "dueDate": "17.11.2026",
+          "total": {
+            "consumed": { "value": 614.8604544994926, "unit": "KWh" },
+            "payable": { "value": 53.53, "unit": "€" }
+          },
+          "consumptions": [
+            {
+              "label": "HOUSEHOLD_ELECTRICITY",
+              "value": 257.59999999999854,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_START",
+              "value": 28050.5,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_READING_AT_PERIOD_END",
+              "value": 28308.1,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HOT_WATER",
+              "value": 165.15495449949395,
+              "unit": "KWh"
+            },
+            {
+              "label": "ELECTRICITY_ON_HEATING",
+              "value": 192.1055,
+              "unit": "KWh"
+            }
+          ],
+          "prices": [
+            {
+              "label": "ELECTRICITY_NETWORK_FEE",
+              "value": 0.05791264509174956,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_SUBSCRIPTION_PER_APARTMENT",
+              "value": 17.9149,
+              "unit": "€"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_RENEWABLE_FEE",
+              "value": 0,
+              "unit": "€/KWh"
+            },
+            {
+              "label": "ELECTRICITY_NETWORK_EXCISE_TAX",
+              "value": 0,
+              "unit": "€/KWh"
+            }
+          ],
+          "paymentRequisites": [
+            { "label": "BILL_NUMBER", "value": "641151798920" },
+            { "label": "RECEIVER", "value": "Enefit OÜ" },
+            { "label": "REFERENCE_NUMBER", "value": "64121654177" },
+            { "label": "Swedbank", "value": "EE322200221112223334" },
+            { "label": "SEB Pank", "value": "EE081010002059413005" },
+            { "label": "Luminor", "value": "EE431700017000115797" },
+            { "label": "LHV", "value": "EE837700771009807601" }
+          ]
+        }
+      ]
+    }
+  ]
+}
